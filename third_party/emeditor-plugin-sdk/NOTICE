@@ -1,0 +1,19 @@
+EmEditor plug-in SDK (vendored)
+===============================
+
+Source:   https://github.com/Emurasoft/emeditor-plugin-library
+Commit:   053b537c0f02973b3da737f90671bcdf09a6fbb6
+Files:    plugin.h, etlframe.h, exports.def (unmodified)
+License:  MIT (see LICENSE in this folder)
+          Copyright (c) 2018 Emurasoft, Inc.
+
+My Edit implements the host side of the EmEditor plug-in ABI only from
+this public SDK and the public Plug-in Reference (help.emeditor.com).
+crates/myedit-plugins/src/sdk.rs is generated from plugin.h by
+tools/gen_plugin_sdk.py and crates/myedit-plugins/src/ffi.rs translates
+its structures; both keep this MIT notice.
+
+No EmEditor binaries are part of My Edit. Plug-ins (and the localisation
+DLLs some of them use) are loaded at run time, in place, from the user's
+own EmEditor installation. "EmEditor" is a trademark of Emurasoft, Inc.;
+My Edit uses the name only to describe compatibility.

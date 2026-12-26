@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["crates/myedit-core", "crates/myedit-filetools", "crates/myedit-grep", "crates/myedit-update", "crates/myedit-json", "crates/myedit-lsp", "crates/myedit-git", "crates/myedit-ai", "crates/myedit-diff", "crates/myedit-csv", "crates/myedit-plugins", "crates/myedit-testplugin", "crates/myedit-shell", "crates/myedit-setup", "crates/app", "third_party/egui-software-render"]
+
+[workspace.package]
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

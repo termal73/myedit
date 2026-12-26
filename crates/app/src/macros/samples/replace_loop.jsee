@@ -1,0 +1,12 @@
+#title = "Cambiar foo por bar (bucle Find)"
+// Recorre el documento con Find y sustituye cada «foo» por «bar».
+document.selection.StartOfDocument(false);
+var n = 0;
+while (document.selection.Find("foo", eeFindNext | eeFindReplaceCase)) {
+    document.selection.Text = "bar";
+    n++;
+}
+OutputBar.writeln("cambios: " + n);
+// Lo mismo con Replace y una expresión regular: «clave=valor» -> «valor:clave».
+n = document.selection.Replace("(\\w+)=(\\w+)", "\\2:\\1", eeFindReplaceRegExp | eeReplaceAll);
+OutputBar.writeln("regex: " + n);

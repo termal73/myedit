@@ -1,0 +1,15 @@
+[package]
+name = "myedit-shell"
+version = "0.4.0"
+edition.workspace = true
+license.workspace = true
+description = "Desktop integration of My Edit: file associations, context menu, myedit:// URIs, shortcuts and uninstall entry (Windows, per user); .desktop files (Linux)"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_System_Registry",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+] }

@@ -1,0 +1,8 @@
+[package]
+name = "myedit-git"
+version = "0.4.0"
+edition.workspace = true
+license.workspace = true
+description = "Git integration for My Edit through the git command line (status, commit, log, branches, blame, line diff)"
+
+[dependencies]

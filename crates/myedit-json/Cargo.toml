@@ -1,0 +1,16 @@
+[package]
+name = "myedit-json"
+version = "0.8.4"
+edition.workspace = true
+license.workspace = true
+description = "JSON / JSON Lines structure inference and record filtering for My Edit, streaming over multi-GB snapshots"
+
+[dependencies]
+myedit-core = { path = "../myedit-core" }
+memchr = "2.7"
+regex = "1.10"
+serde = "1"
+serde_json = "1"
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_ProcessStatus", "Win32_System_Threading", "Win32_System_SystemInformation"] }

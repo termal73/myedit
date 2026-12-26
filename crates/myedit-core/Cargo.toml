@@ -1,0 +1,25 @@
+[package]
+name = "myedit-core"
+version = "0.8.4"
+edition.workspace = true
+license.workspace = true
+description = "Core text engine of My Edit: memory-mapped piece table for multi-GB files"
+
+[dependencies]
+memmap2 = "0.9"
+memchr = "2.7"
+regex = "1.10"
+# "Regex avanzada": lookaround and backreferences (backtracking, bounded).
+fancy-regex = "0.14"
+encoding_rs = "0.8"
+chardetng = "0.1"
+unicode-normalization = "0.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Memory", "Win32_System_Threading", "Win32_System_SystemInformation", "Win32_Security", "Win32_Security_Authorization"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_ProcessStatus", "Win32_System_Threading", "Win32_System_SystemInformation", "Win32_Security"] }

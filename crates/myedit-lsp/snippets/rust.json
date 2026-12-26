@@ -1,0 +1,42 @@
+{
+  "Función": {
+    "prefix": ["fn", "funcion"],
+    "body": ["fn ${1:nombre}(${2}) ${3:-> ${4:()} }{", "\t$0", "}"],
+    "description": "Función"
+  },
+  "Prueba": {
+    "prefix": "test",
+    "body": ["#[test]", "fn ${1:caso}() {", "\t$0", "}"],
+    "description": "Función de prueba"
+  },
+  "Módulo de pruebas": {
+    "prefix": "modtest",
+    "body": ["#[cfg(test)]", "mod tests {", "\tuse super::*;", "", "\t#[test]", "\tfn ${1:caso}() {", "\t\t$0", "\t}", "}"],
+    "description": "Módulo de pruebas con una prueba"
+  },
+  "Estructura": {
+    "prefix": "struct",
+    "body": ["#[derive(${1:Debug, Clone})]", "pub struct ${2:Nombre} {", "\t${3:campo}: ${4:Tipo},", "}$0"],
+    "description": "Estructura con derive"
+  },
+  "Implementación": {
+    "prefix": "impl",
+    "body": ["impl ${1:Tipo} {", "\t$0", "}"],
+    "description": "Bloque impl"
+  },
+  "Match": {
+    "prefix": "match",
+    "body": ["match ${1:valor} {", "\t${2:patrón} => ${3:todo!()},", "\t_ => ${4:todo!()},", "}$0"],
+    "description": "Expresión match"
+  },
+  "Si let": {
+    "prefix": "iflet",
+    "body": ["if let ${1:Some(${2:x})} = ${3:valor} {", "\t$0", "}"],
+    "description": "if let"
+  },
+  "Imprimir depuración": {
+    "prefix": "dbgp",
+    "body": "eprintln!(\"${1:valor} = {:?}\", ${1:valor});$0",
+    "description": "eprintln! con el nombre y el valor (marcador reflejado)"
+  }
+}

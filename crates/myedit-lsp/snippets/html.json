@@ -1,0 +1,17 @@
+{
+  "Documento HTML": {
+    "prefix": ["html5", "doc"],
+    "body": ["<!doctype html>", "<html lang=\"${1:es}\">", "<head>", "\t<meta charset=\"utf-8\">", "\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">", "\t<title>${2:Título}</title>", "</head>", "<body>", "\t$0", "</body>", "</html>"],
+    "description": "Esqueleto de documento HTML"
+  },
+  "Enlace": {
+    "prefix": "enlace",
+    "body": "<a href=\"${1:#}\">${2:texto}</a>$0",
+    "description": "Elemento a"
+  },
+  "Tabla": {
+    "prefix": "tabla",
+    "body": ["<table>", "\t<thead>", "\t\t<tr><th>${1:Columna}</th></tr>", "\t</thead>", "\t<tbody>", "\t\t<tr><td>$0</td></tr>", "\t</tbody>", "</table>"],
+    "description": "Tabla con cabecera"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Función": {
+    "prefix": ["function", "funcion"],
+    "body": ["function ${1:nombre}(${2}) {", "\t$0", "}"],
+    "description": "Función"
+  },
+  "Función flecha": {
+    "prefix": "flecha",
+    "body": "const ${1:nombre} = (${2}) => {\n\t$0\n};",
+    "description": "Función flecha en una constante"
+  },
+  "Registro en consola": {
+    "prefix": ["log", "clog"],
+    "body": "console.log(${1:valor});$0",
+    "description": "console.log"
+  },
+  "Recorrer array": {
+    "prefix": "forof",
+    "body": ["for (const ${1:elemento} of ${2:lista}) {", "\t$0", "}"],
+    "description": "Bucle for...of"
+  },
+  "Función asíncrona con try": {
+    "prefix": "asynctry",
+    "body": ["async function ${1:nombre}(${2}) {", "\ttry {", "\t\t$0", "\t} catch (${3:err}) {", "\t\tconsole.error(${3:err});", "\t}", "}"],
+    "description": "async function con try/catch"
+  }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "myedit-diff"
+version = "0.8.4"
+edition.workspace = true
+license.workspace = true
+description = "Line and character diff of My Edit: parallel line hashing, patience-anchored Myers, bounded memory for multi-GB files"
+
+[dependencies]
+myedit-core = { path = "../myedit-core" }
+memchr = "2.7"

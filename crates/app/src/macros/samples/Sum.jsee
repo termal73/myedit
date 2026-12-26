@@ -1,0 +1,39 @@
+#title = "Sumar los números de la selección"
+// Suma los números de la selección (o de todo el documento si no hay
+// selección), línea a línea, y escribe el total, la cantidad y la media en
+// la ventana de resultados y en la barra de estado. Acepta signo, decimales
+// con punto o con coma y separadores de miles con espacio fino o punto
+// cuando la coma es la decimal ("1.234,5").
+function numbers(s) {
+    var out = [];
+    var re = /[-+]?(?:\d{1,3}(?:[.\u00a0\u202f]\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?|[.,]\d+)/g;
+    var m;
+    while ((m = re.exec(s)) !== null) {
+        var t = m[0];
+        if (/[.\u00a0\u202f]\d{3}/.test(t) && (t.indexOf(",") >= 0 || /[\u00a0\u202f ]/.test(t))) {
+            t = t.replace(/[.\u00a0\u202f]/g, "").replace(",", ".");
+        } else {
+            t = t.replace(",", ".");
+        }
+        var v = parseFloat(t);
+        if (!isNaN(v)) out.push(v);
+    }
+    return out;
+}
+var total = 0, count = 0;
+function add(s) {
+    var v = numbers(s);
+    for (var i = 0; i < v.length; i++) { total += v[i]; count++; }
+}
+if (document.selection.IsEmpty) {
+    var n = document.GetLines();
+    for (var y = 1; y <= n; y++) add(document.GetLine(y));
+} else {
+    var lines = document.selection.Text.split(/\r\n|\r|\n/);
+    for (var k = 0; k < lines.length; k++) add(lines[k]);
+}
+// Rounds away binary noise (0.1 + 0.2).
+total = Math.round(total * 1e10) / 1e10;
+var avg = count ? Math.round(total / count * 1e10) / 1e10 : 0;
+OutputBar.writeln("Suma: " + total + "  (" + count + " números, media " + avg + ")");
+status = "Suma: " + total + " (" + count + " números)";

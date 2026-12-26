@@ -1,0 +1,22 @@
+{
+  "Bloque de código": {
+    "prefix": ["codigo", "```"],
+    "body": ["```${1:texto}", "$0", "```"],
+    "description": "Bloque de código con lenguaje"
+  },
+  "Enlace": {
+    "prefix": "enlace",
+    "body": "[${1:texto}](${2:url})$0",
+    "description": "Enlace Markdown"
+  },
+  "Tabla": {
+    "prefix": "tabla",
+    "body": ["| ${1:Columna 1} | ${2:Columna 2} |", "|---|---|", "| $3 | $0 |"],
+    "description": "Tabla de dos columnas"
+  },
+  "Tarea": {
+    "prefix": "tarea",
+    "body": "- [ ] ${1:tarea}$0",
+    "description": "Elemento de lista de tareas"
+  }
+}

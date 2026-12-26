@@ -1,0 +1,111 @@
+[package]
+name = "myedit-app"
+version = "0.8.4"
+edition.workspace = true
+license.workspace = true
+description = "My Edit: editor de texto para Windows y Linux pensado para ficheros enormes"
+build = "build.rs"
+
+[[bin]]
+name = "myedit"
+path = "src/main.rs"
+
+[features]
+default = ["emeditor-plugins"]
+# Test-only automation, never enabled in release builds: enables both
+# drivers, src/e2e.rs (find all / replace all), src/json_e2e.rs (JSON panel)
+# and src/grep_e2e.rs (find / replace in files, MYEDIT_E2E_GREP_*).
+e2e = ["myedit-plugins?/e2e"]
+# Host for EmEditor-compatible plug-ins (Windows x64; a no-op elsewhere).
+emeditor-plugins = ["dep:myedit-plugins"]
+
+[dependencies]
+myedit-core = { path = "../myedit-core" }
+myedit-json = { path = "../myedit-json" }
+myedit-csv = { path = "../myedit-csv" }
+myedit-update = { path = "../myedit-update" }
+myedit-grep = { path = "../myedit-grep" }
+myedit-filetools = { path = "../myedit-filetools" }
+myedit-lsp = { path = "../myedit-lsp" }
+myedit-git = { path = "../myedit-git" }
+myedit-ai = { path = "../myedit-ai" }
+myedit-diff = { path = "../myedit-diff" }
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "clipboard"] }
+# Fonts of the system for other scripts, looked up only when needed.
+egui_system_font_provider = "0.37"
+# Window drawn by the processor (soft_window.rs).
+egui-software-render = { path = "../../third_party/egui-software-render" }
+egui-winit = { version = "0.37", default-features = false, features = ["clipboard"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06"] }
+softbuffer = { version = "0.4", default-features = false }
+bytemuck = "1"
+rfd = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+memchr = "2.7"
+regex = "1.10"
+# Font parsing check before handing a font to egui (same crate and
+# features epaint uses, so it adds nothing to the build).
+skrifa = { version = "0.44", default-features = false, features = ["std", "autohint_shaping"] }
+sha2 = "0.10"
+# Markdown: conversions (markup.rs) and the native preview (preview.rs).
+pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
+egui_commonmark = { version = "0.26", default-features = false, features = ["pulldown_cmark"] }
+# Integrated web panel (web.rs): http(s) pages read as text, never scripts.
+ureq = { version = "2", default-features = false, features = ["tls"] }
+url = "2"
+# Macro clipboard (clipboardData.getData, "Ejecutar macro del portapapeles");
+# already a dependency of egui-winit.
+arboard = { version = "3.7", default-features = false }
+rquickjs = "0.15"
+# The editor's monospace font (Hack), embedded in exported PDFs.
+epaint_default_fonts = "0.37"
+myedit-shell = { path = "../myedit-shell" }
+
+[target.'cfg(windows)'.dependencies]
+# EmEditor-compatible plug-in host (feature emeditor-plugins; Windows only).
+myedit-plugins = { path = "../myedit-plugins", optional = true }
+# The main window's HWND (plug-in host, tray icon).
+raw-window-handle = "0.6"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Printing",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Storage_FileSystem",
+    "Win32_Storage_Xps",
+    "Win32_System_Com",
+    "Win32_System_Console",
+    "Win32_System_IO",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Ole",
+    "Win32_System_Pipes",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_System_Time",
+    "Win32_System_Variant",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+# Single instance over a unix socket (instance.rs).
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# Linux: winit needs at least one windowing backend; both X11 and Wayland
+# (picked at runtime, Wayland first when available).
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.37", default-features = false, features = ["x11", "wayland"] }
+softbuffer = { version = "0.4", default-features = false, features = ["x11", "x11-dlopen", "wayland", "wayland-dlopen"] }
+
+[dev-dependencies]
+# examples/icon_png.rs (Linux packaging icons)
+png = "0.18"
+tempfile = "3"
+
+[build-dependencies]
+embed-resource = "3"

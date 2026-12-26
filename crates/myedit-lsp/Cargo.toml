@@ -1,0 +1,28 @@
+[package]
+name = "myedit-lsp"
+version = "0.4.0"
+edition.workspace = true
+license.workspace = true
+description = "Code intelligence for My Edit: Language Server Protocol client, snippets, ctags, tag jump and word completion"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1.10"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Time"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+
+# Minimal language server used by the protocol tests and the app e2e (never
+# shipped: the release packaging builds only `myedit-app`).
+[[bin]]
+name = "myedit-fake-lsp"
+path = "src/bin/fake_lsp.rs"
+test = false
+doc = false

@@ -1,0 +1,38 @@
+{
+  // Fragmentos de My Edit para cualquier tipo de archivo.
+  "Fecha de hoy": {
+    "prefix": "fecha",
+    "body": "$CURRENT_DATE/$CURRENT_MONTH/$CURRENT_YEAR$0",
+    "description": "Fecha actual (dd/mm/aaaa)"
+  },
+  "Fecha ISO": {
+    "prefix": "fechaiso",
+    "body": "$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE$0",
+    "description": "Fecha actual (aaaa-mm-dd)"
+  },
+  "Hora": {
+    "prefix": "hora",
+    "body": "$CURRENT_HOUR:$CURRENT_MINUTE$0",
+    "description": "Hora actual (hh:mm)"
+  },
+  "Fecha larga": {
+    "prefix": "fechalarga",
+    "body": "$CURRENT_DAY_NAME, $CURRENT_DATE de ${CURRENT_MONTH_NAME/(.*)/${1:/downcase}/} de $CURRENT_YEAR$0",
+    "description": "Día de la semana y fecha completa"
+  },
+  "Nombre del archivo": {
+    "prefix": "nombrearchivo",
+    "body": "$TM_FILENAME$0",
+    "description": "Nombre del archivo actual"
+  },
+  "Identificador único": {
+    "prefix": "uuid",
+    "body": "$UUID$0",
+    "description": "UUID aleatorio"
+  },
+  "Nota pendiente": {
+    "prefix": "pendiente",
+    "body": "${LINE_COMMENT:#} PENDIENTE($CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE): ${1:descripción}$0",
+    "description": "Comentario de tarea pendiente con fecha"
+  }
+}

@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=My Edit
+GenericName=Text Editor
+GenericName[es]=Editor de texto
+Comment=Text editor for huge files
+Comment[es]=Editor de texto para archivos enormes
+Exec=myedit %F
+Icon=myedit
+Terminal=false
+Categories=Utility;TextEditor;Development;
+MimeType=text/plain;text/csv;text/x-log;application/json;application/x-ndjson;application/xml;
+Keywords=text;editor;log;json;large;huge;
+StartupNotify=true
+StartupWMClass=MyEdit

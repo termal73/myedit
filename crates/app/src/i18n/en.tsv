@@ -1,0 +1,1010 @@
+# English catalogue of My Edit (español<TAB>English). Keyed by the Spanish
+# source text; see src/i18n.rs.
+Archivo	File
+Diseño «{}» aplicado	Layout «{}» applied
+# Menus, commands, tooltips, status bar and dialogs (0.8.0).
+(automático)	(automatic)
+(detectar)	(detect)
+(general)	(general)
+(menú vacío)	(empty menu)
+(sin comandos todavía)	(no commands yet)
+(sin nombre)	(unnamed)
+A ancho completo	Full width
+A ancho medio	Half width
+Abre el enlace, la dirección o la ruta con línea que hay bajo el cursor	Opens the link, address or path with line number under the cursor
+Abre la lista de comandos y atajos en una pestaña (se puede imprimir)	Opens the list of commands and shortcuts in a tab (can be printed)
+Abre solo un rango de bytes o de líneas de un archivo enorme	Opens only a range of bytes or lines of a huge file
+Abrir .csv y .tsv en modo CSV	Open .csv and .tsv in CSV mode
+Abrir avanzado (líneas de ancho fijo)…	Advanced open (fixed-width lines)…
+Abrir carpeta contenedora	Open containing folder
+Abrir carpeta en el explorador…	Open folder in Explorer…
+Abrir como binario…	Open as binary…
+Abrir como solo lectura…	Open as read-only…
+Abrir el enlace del cursor	Open link at cursor
+Abrir espacio de trabajo…	Open workspace…
+Abrir especial	Open special
+Abrir la cadena activa	Open the active string
+Abrir la carpeta de macros	Open the macros folder
+Abrir la dirección seleccionada en el navegador integrado	Open the selected address in the built-in browser
+Abrir los archivos binarios en vista hexadecimal	Open binary files in hex view
+Abrir rango de archivo…	Open file range…
+Abrir recientes	Open recent
+Abrir terminal aquí	Open terminal here
+Abrir…	Open…
+Acciones de código…	Code actions…
+Acento agudo (´) en la siguiente letra	Acute accent (´) on the next letter
+Acento grave (`) en la siguiente letra	Grave accent (`) on the next letter
+Aceptar	OK
+Acerca de My Edit	About My Edit
+Acercar	Zoom in
+Actualizar el estado de Git	Refresh Git status
+Actualizar la lista de macros	Refresh the macro list
+Adelante (posición siguiente)	Forward (next position)
+Administrar plug-ins…	Manage plug-ins…
+Agrupar líneas similares	Group similar lines
+Ajusta al ancho imprimible de la página configurada en «Página…».	Fits the printable page width set in "Page…".
+Ajustar a un número de columnas	Wrap to a number of columns
+Ajustar al ancho de la página	Fit to page width
+Ajustar al ancho de la ventana	Fit to window width
+Ajustar líneas al ancho	Wrap lines to width
+Ajuste de línea	Word wrap
+Ajuste de línea al comparar	Word wrap when comparing
+Ajuste de línea:	Word wrap:
+Ajustes	Settings
+Ajustes sincronizados	Settings synced
+Ajustes sincronizados: ya estaban al día	Settings synced: already up to date
+Al desplazar un panel de la ventana dividida, el otro se desplaza lo mismo	When one pane of the split window scrolls, the other scrolls the same amount
+Al mover el cursor en un lado, el del otro va a la línea enfrentada	When the cursor moves on one side, the other side's cursor goes to the matching line
+Alejar	Zoom out
+Alinear columnas (rellenar con espacios)	Align columns (pad with spaces)
+Alinear columnas a la derecha	Align columns to the right
+Alinear la tabla de Markdown	Align Markdown table
+Alternar comentario de línea	Toggle line comment
+Ampliar: mostrar todo	Expand: show all
+Ancho de tabulación:	Tab width:
+Ancho de tabulación: 2	Tab width: 2
+Ancho de tabulación: 4	Tab width: 4
+Ancho de tabulación: 8	Tab width: 8
+Ancho y alineación	Width and alignment
+Anillo (˚) en la siguiente letra	Ring (˚) on the next letter
+Anterior	Previous
+Anterior resultado de archivos	Previous file results
+Anular dinamización (Unpivot)…	Unpivot…
+Archivo actual	Current file
+Archivo…	File…
+Asistente de expresiones regulares	Regular expression assistant
+Asistente de expresiones regulares…	Regular expression assistant…
+Asociar extensiones	Associate extensions
+Asociar extensiones…	Associate extensions…
+Atajos de teclado	Keyboard shortcuts
+Atajos de teclado…	Keyboard shortcuts…
+Atrás (posición anterior)	Back (previous position)
+Aumentar sangría	Increase indent
+Avanzado	Advanced
+Avisos de archivos borrados, seguidos y recargados; se abre sola con cada aviso nuevo	Notices of deleted, followed and reloaded files; opens by itself with each new notice
+Ayuda	Help
+Ayuda de My Edit	My Edit help
+Ayudas visuales	Visual aids
+Añadir a favoritos	Add to favorites
+Añadir columna al final	Add column at the end
+Añadir cursor en la línea anterior	Add cursor on the previous line
+Añadir cursor en la línea siguiente	Add cursor on the next line
+Añadir fila de cabecera…	Add header row…
+Añadir la siguiente coincidencia a la selección	Add next match to selection
+Añadir separador	Add separator
+Añadir un comando	Add a command
+Bajar	Move down
+Barra de favoritos	Favorites bar
+Barra de funciones	Function bar
+Barra de herramientas	Toolbar
+Barra de notificaciones	Notification bar
+Barras	Bars
+Barras de color junto a los números de línea: añadido, modificado y borrado respecto a HEAD	Color bars next to line numbers: added, modified and deleted compared to HEAD
+Barras y menús personalizados guardados	Saved custom bars and menus
+Bloque de código	Code block
+Borrar el contenido de las celdas	Clear the contents of the cells
+Borrar el contenido de las columnas	Clear the contents of the columns
+Borrar el resaltado de búsqueda	Clear search highlighting
+Borrar hasta el final de la línea	Delete to end of line
+Borrar hasta el principio de la línea	Delete to start of line
+Borrar la lista de archivos recientes	Clear the recent files list
+Busca caracteres invisibles, de dirección, espacios especiales y letras que se confunden con las latinas	Finds invisible characters, direction characters, special spaces and letters that look like Latin ones
+Buscar	Find
+Buscar actualizaciones al iniciar	Check for updates at startup
+Buscar actualizaciones…	Check for updates…
+Buscar anterior	Find previous
+Buscar bytes	Find bytes
+Buscar bytes siguiente	Find next bytes
+Buscar bytes…	Find bytes…
+Buscar caracteres de aviso	Find warning characters
+Buscar en archivos…	Find in files…
+Buscar en las preferencias…	Search preferences…
+Buscar en todas las pestañas abiertas	Find in all open tabs
+Buscar la palabra del cursor	Find word at cursor
+Buscar la palabra del cursor hacia atrás	Find word at cursor backwards
+Buscar números en un rango (100..250)	Find numbers in a range (100..250)
+Buscar referencias	Find references
+Buscar siguiente	Find next
+Buscar solo en la selección	Find in selection only
+Buscar texto o expresión regular	Find text or regular expression
+Buscar todas	Find all
+Buscar todas…	Find all…
+Buscar todos los caracteres de aviso	Find all warning characters
+Buscar:	Find:
+Buscar…	Find…
+Búsqueda aproximada (con diferencias)	Fuzzy search (with differences)
+CONSTANTE_MAYÚSCULAS	UPPER_CASE_CONSTANT
+CSV	CSV
+Cada menú de usuario aparece en la barra de menús y en «Menú de usuario» (Ctrl+K, M).	Each user menu appears in the menu bar and in "User menu" (Ctrl+K, M).
+Cadenas activas	Active strings
+Cadenas activas…	Active strings…
+Cambiar de panel	Switch pane
+Cambiar el nombre del símbolo…	Rename symbol…
+Cambios sin guardar	Unsaved changes
+Cancelar	Cancel
+Cancelar búsqueda en archivos	Cancel find in files
+Cancelar la conversión de fin de línea	Cancel line ending conversion
+Cancelar la transformación	Cancel the transformation
+Caracteres de aviso	Warning characters
+Carpeta de diccionarios del usuario…	User dictionaries folder…
+Carpeta de sincronización	Sync folder
+Carpeta:	Folder:
+Carpetas recientes	Recent folders
+Carácter cambiado anterior	Previous changed character
+Carácter cambiado siguiente	Next changed character
+Carácter de aviso anterior	Previous warning character
+Carácter por código…	Character by code…
+Carón (ˇ) en la siguiente letra	Caron (ˇ) on the next letter
+Cedilla (¸) en la siguiente letra	Cedilla (¸) on the next letter
+Celda anterior	Previous cell
+Celda siguiente	Next cell
+Celdas	Cells
+Cerrar	Close
+Cerrar (Esc)	Close (Esc)
+Cerrar la barra de búsqueda	Close the find bar
+Cerrar las demás	Close others
+Cerrar las que no tienen cambios	Close those without changes
+Cerrar pestaña	Close tab
+Cerrar todas	Close all
+Cerrar varias	Close several
+Circunflejo (^) en la siguiente letra	Circumflex (^) on the next letter
+Cita	Quote
+Claude, un servicio compatible con OpenAI o un modelo local (Ollama, LM Studio, llama.cpp)	Claude, an OpenAI-compatible service or a local model (Ollama, LM Studio, llama.cpp)
+Codificación:	Encoding:
+Codificar Base64	Encode Base64
+Codificar Base64 (URL)	Encode Base64 (URL)
+Codificar URL (porcentaje)	Encode URL (percent)
+Codificar entidades HTML	Encode HTML entities
+Codificar entidades HTML (numéricas)	Encode HTML entities (numeric)
+Codificar un archivo binario en Base64…	Encode a binary file as Base64…
+Codificar y decodificar	Encode and decode
+Coincidir mayúsculas y minúsculas	Match case
+Colores del tema…	Theme colors…
+Columnas	Columns
+Columnas de ancho fijo a CSV…	Fixed-width columns to CSV…
+Columnas de las guías…	Guide columns…
+Columnas del ajuste…	Wrap columns…
+Columnas en MAYÚSCULAS	Columns in UPPERCASE
+Columnas en Tipo Título	Columns in Title Case
+Columnas en minúsculas	Columns in lowercase
+Columnas inmovilizadas: 0	Frozen columns: 0
+Columnas inmovilizadas: 1	Frozen columns: 1
+Columnas inmovilizadas: 2	Frozen columns: 2
+Columnas inmovilizadas: 3	Frozen columns: 3
+Columnas inmovilizadas: 4	Frozen columns: 4
+Combinar archivos…	Merge files…
+Combinar columnas…	Merge columns…
+Combinar con otro CSV (Join)…	Merge with another CSV (Join)…
+Combinar líneas con la misma clave…	Merge lines with the same key…
+Comentar líneas	Comment lines
+Comentarios	Comments
+Comentarios de línea (//, #, --…) según la extensión del documento izquierdo	Line comments (//, #, --…) according to the left document's extension
+Compara el documento activo con el del otro grupo (o con la pestaña usada antes), lado a lado	Compares the active document with the one in the other group (or the previously used tab), side by side
+Compara el documento con el archivo tal como está guardado en el disco	Compares the document with the file as saved on disk
+Compara los bytes de los dos documentos como volcados hexadecimales (hasta 16 MB)	Compares the bytes of the two documents as hex dumps (up to 16 MB)
+Comparar	Compare
+Comparar con el portapapeles	Compare with clipboard
+Comparar con la otra pestaña	Compare with the other tab
+Comparar con la versión guardada	Compare with saved version
+Comparar con…	Compare with…
+Comparar en hexadecimal	Compare in hex
+Completar palabra (documentos abiertos)	Complete word (open documents)
+Comprobación de caracteres	Character check
+Comprobación de caracteres…	Character check…
+Comprobar la sintaxis CSV	Check CSV syntax
+Con el ajuste de línea activado: parte de verdad las filas de la selección (o de la línea del cursor)	With word wrap on: truly splits the rows of the selection (or of the cursor line)
+Con un solo grupo, crea un segundo grupo de pestañas	With a single group, creates a second tab group
+Conectar IA	Connect AI
+Conectar IA…	Connect AI…
+Confirmar cambios (commit)…	Commit changes…
+Conflictos de sincronización	Sync conflicts
+Consultar la columna en el panel Datos	Look up the column in the Data panel
+Contar coincidencias	Count matches
+Contar líneas únicas	Count unique lines
+Contar palabras y caracteres…	Count words and characters…
+Contenido de las columnas	Column contents
+Contraer líneas vacías consecutivas	Collapse consecutive empty lines
+Convertir	Convert
+Convertir a otro formato…	Convert to another format…
+Convertir codificación (al guardar)	Convert encoding (on save)
+Convertir fin de línea a CR (Mac clásico)	Convert line ending to CR (classic Mac)
+Convertir fin de línea a CRLF (Windows)	Convert line ending to CRLF (Windows)
+Convertir fin de línea a LF (Unix)	Convert line ending to LF (Unix)
+Convierte todos los finales de línea del documento en un solo paso de deshacer	Converts all line endings in the document in a single undo step
+Convirtiendo a UTF-8… {} %	Converting to UTF-8… {} %
+Copia los ajustes y los atajos a una carpeta (NAS, unidad USB…) y desde ella	Copies settings and shortcuts to a folder (NAS, USB drive…) and back from it
+Copia settings.json y keybindings.json a una carpeta (por ejemplo, de un NAS) y desde ella. Sin servicios en la nube: copias de archivos.	Copies settings.json and keybindings.json to a folder (for example, on a NAS) and back from it. No cloud services: file copies.
+Copiado especial	Special copy
+Copiando a una copia local… {} %	Copying to a local copy… {} %
+Copiar	Copy
+Copiar al otro lado	Copy to the other side
+Copiar al seleccionar	Copy on select
+Copiar carpeta	Copy folder
+Copiar columnas	Copy columns
+Copiar como HTML	Copy as HTML
+Copiar como hexadecimal	Copy as hex
+Copiar como texto	Copy as text
+Copiar con saltos en los puntos de ajuste	Copy with breaks at wrap points
+Copiar en la codificación del sistema	Copy in the system encoding
+Copiar enlace myedit://	Copy myedit:// link
+Copiar las líneas marcadas	Copy marked lines
+Copiar nombre del archivo	Copy file name
+Copiar ruta completa	Copy full path
+Copiar todo al otro lado	Copy all to the other side
+Corrector ortográfico	Spell checker
+Corregir ortografía con IA	Fix spelling with AI
+Cortar	Cut
+Cortar columnas	Cut columns
+Cortar las líneas marcadas	Cut marked lines
+Ctrl+Mayús+F / Alt+Intro: lista todas las coincidencias en el panel «Resultados de búsqueda» mientras las encuentra	Ctrl+Shift+F / Alt+Enter: lists all matches in the "Search results" panel as they are found
+Cursiva	Italic
+Cursores al final de las líneas seleccionadas	Cursors at the end of the selected lines
+Cursores al inicio de las líneas seleccionadas	Cursors at the start of the selected lines
+Código	Code
+Código del carácter bajo el cursor	Code of the character under the cursor
+Código del carácter bajo el cursor (Ctrl+I); clic para el detalle	Code of the character under the cursor (Ctrl+I); click for details
+Código en línea	Inline code
+Datos	Data
+Datos: alternar la sintaxis de la consulta (filtro / SQL)	Data: toggle query syntax (filter / SQL)
+Datos: ejecutar la consulta	Data: run the query
+Datos: exportar los resultados a CSV	Data: export the results to CSV
+Datos: limpiar el filtro y los resultados	Data: clear the filter and results
+Datos: mostrar u ocultar el panel (JSON, CSV, SQL)	Data: show or hide the panel (JSON, CSV, SQL)
+Datos: reanalizar el documento	Data: re-parse the document
+Decodifica la selección (o todo el documento) y guarda los bytes en un archivo	Decodes the selection (or the whole document) and saves the bytes to a file
+Decodificar Base64	Decode Base64
+Decodificar Base64 (URL)	Decode Base64 (URL)
+Decodificar Base64 a un archivo binario…	Decode Base64 to a binary file…
+Decodificar URL (porcentaje)	Decode URL (percent)
+Decodificar entidades HTML	Decode HTML entities
+Dejar solo la selección principal	Keep only the primary selection
+Descartar cambios	Discard changes
+Descartar los cambios recuperados	Discard the recovered changes
+Descomentar líneas	Uncomment lines
+Desescapar cadena JSON	Unescape JSON string
+Desescapar nombres universales (\uXXXX)	Unescape universal names (\uXXXX)
+Deshacer	Undo
+Desplazamiento sincronizado	Synchronized scrolling
+Desplazamiento suave	Smooth scrolling
+Desplazamiento | 16 bytes | texto; edición byte a byte (Insert: insertar o sobrescribir, Tab: columna)	Offset | 16 bytes | text; byte-by-byte editing (Insert: insert or overwrite, Tab: column)
+Desplegar todo	Unfold all
+Detener la IA	Stop the AI
+Detener la macro	Stop the macro
+Diferencia anterior	Previous difference
+Diferencia siguiente	Next difference
+Direcciones web y de correo, y referencias «archivo:línea» (Tag Links). También con Ctrl+clic	Web and email addresses, and "file:line" references (Tag Links). Also with Ctrl+click
+Diseños de ventana	Window layouts
+Diseños de ventana…	Window layouts…
+Dividir archivo…	Split file…
+Dividir columna…	Split column…
+Dividir horizontalmente	Split horizontally
+Dividir líneas por delimitador	Split lines by delimiter
+Dividir verticalmente	Split vertically
+División	Split
+Diéresis (¨) en la siguiente letra	Diaeresis (¨) on the next letter
+Documento vacío, nuevo y pegar, con codificación o desde plantilla	Empty, new and paste document, with encoding or from template
+Dos vistas del mismo documento, lado a lado	Two views of the same document, side by side
+Dos vistas del mismo documento, una encima de la otra, cada una con su cursor y su desplazamiento	Two views of the same document, one above the other, each with its own cursor and scroll position
+Duplicados avanzado	Advanced duplicates
+Duplicados avanzado…	Advanced duplicates…
+Duplicar columnas	Duplicate columns
+Duplicar línea	Duplicate line
+Duplicar selección	Duplicate selection
+Editar	Edit
+Editar celda… (F2)	Edit cell… (F2)
+Editar la macro actual	Edit the current macro
+Ejecutar archivo de macro…	Run macro file…
+Ejecutar con argumentos	Run with arguments
+Ejecutar con argumentos…	Run with arguments…
+Ejecutar herramienta externa	Run external tool
+Ejecutar la macro actual	Run current macro
+Ejecutar macro del portapapeles	Run macro from clipboard
+El archivo está en una unidad de red o extraíble: se muestra una copia local. Guardar escribe en el archivo original.	The file is on a network or removable drive: a local copy is shown. Save writes to the original file.
+El grupo activo delante; de los demás se ven sus pestañas, escalonadas	The active group in front; the tabs of the others are shown, staggered
+El menú del botón derecho del ratón (se cambia en Herramientas › Personalizar barras y menús)	The right-click menu (change it in Tools › Customize toolbars and menus)
+El punto (.) también coincide con los saltos de línea	The dot (.) also matches line breaks
+Elementos	Items
+Elige un archivo y lo compara con el documento activo	Choose a file and compare it with the active document
+Eliminar	Delete
+Eliminar columnas	Delete columns
+Eliminar columnas vacías	Delete empty columns
+Eliminar las líneas marcadas	Delete marked lines
+Eliminar línea	Delete line
+Eliminar líneas vacías	Delete empty lines
+Encabezados de columna	Column headers
+Encabezados: 0, 1, 2…	Headers: 0, 1, 2…
+Encabezados: 1, 2, 3…	Headers: 1, 2, 3…
+Encabezados: A, B, C…	Headers: A, B, C…
+Enlace	Link
+Enlace que abre este archivo en la posición del cursor	Link that opens this file at the cursor position
+Enlaces y cadenas activas	Links and active strings
+Ensanchar columnas	Widen columns
+Entrecomillar todas las celdas	Quote all cells
+Enviar comentarios	Send feedback
+Enviar comentarios…	Send feedback…
+Error de carga: {}	Load error: {}
+Esc: dejar solo la selección principal o cerrar la búsqueda	Esc: keep only the main selection or close the search
+Escapar cadena JSON	Escape JSON string
+Escapar como nombres universales (\uXXXX)	Escape as universal names (\uXXXX)
+Escritura de rango sin terminar	Unterminated range escape
+Espacios a tabuladores (sangría)	Spaces to tabs (indentation)
+Espacios de trabajo	Workspaces
+Espacios y sangría	Spaces and indentation
+Espacios: comparar todos	Spaces: compare all
+Espacios: ignorar al principio y al final	Spaces: ignore at start and end
+Espacios: ignorar la cantidad	Spaces: ignore amount
+Espacios: ignorar todos	Spaces: ignore all
+Esquema (bloques)	Outline (blocks)
+Estadísticas del documento	Document statistics
+Estadísticas por columna	Statistics per column
+Estadísticas: cadenas frecuentes y líneas más largas…	Statistics: frequent strings and longest lines…
+Este equipo:	This PC:
+Estimado; indexadas {} por ahora	Estimated; {} indexed so far
+Estos comandos no aparecen en los menús; siguen en la paleta y con su atajo.	These commands do not appear in the menus; they remain in the palette and with their shortcut.
+Estrechar columnas	Narrow columns
+Estrechar: mostrar solo las líneas seleccionadas	Narrow: show only the selected lines
+Examinar…	Browse…
+Explicar código	Explain code
+Explorador de archivos	File explorer
+Exportar a PDF…	Export to PDF…
+Exportar ajustes…	Export settings…
+Expresión regular	Regular expression
+Extensiones:	Extensions:
+Extraer columnas a un documento nuevo	Extract columns to a new document
+Extraer las líneas filtradas a un documento nuevo	Extract the filtered lines to a new document
+Extraer las líneas marcadas a un documento nuevo	Extract the marked lines to a new document
+F1-F12 con los comandos de cada tecla (con Mayús, Ctrl o Alt pulsadas, los de esa combinación)	F1-F12 with each key's commands (with Shift, Ctrl or Alt held, those of that combination)
+Favoritos	Favorites
+Fecha y hora	Date and time
+Fetch	Fetch
+Fijar pestaña	Pin tab
+Filas inmovilizadas: 0	Frozen rows: 0
+Filas inmovilizadas: 1	Frozen rows: 1
+Filas inmovilizadas: 2	Frozen rows: 2
+Filas inmovilizadas: 3	Frozen rows: 3
+Filas inmovilizadas: 4	Frozen rows: 4
+Filtrar por la columna actual	Filter by current column
+Filtrar por la palabra del cursor	Filter by word at cursor
+Filtro	Filter
+Filtro…	Filter…
+Fin de línea:	Line ending:
+Fin lógico de la línea	Logical end of line
+Final de la ventana	End of window
+Flash Fill (rellenar según los ejemplos)	Flash Fill (fill based on examples)
+Formatear documento	Format document
+Formatear selección	Format selection
+Formato	Format
+Formato HTML del portapapeles (con el texto sin formato también)	HTML clipboard format (with plain text too)
+Formato definido por el usuario…	User-defined format…
+Formato: CSV (coma)	Format: CSV (comma)
+Formato: CSV (punto y coma)	Format: CSV (semicolon)
+Formato: DSV (barra vertical |)	Format: DSV (vertical bar |)
+Formato: TSV (tabulador)	Format: TSV (tab)
+Fragmentos	Snippets
+Fragmentos…	Snippets…
+Fuente…	Font…
+GUID / UUID	GUID / UUID
+Generar archivo de etiquetas (ctags -R)	Generate tags file (ctags -R)
+Generar informe (diff unificado)	Generate report (unified diff)
+Generar informe HTML…	Generate HTML report…
+Generar texto en el cursor…	Generate text at cursor…
+Git	Git
+Grupos de pestañas	Tab groups
+Grupos: cascada	Groups: cascade
+Grupos: en columnas	Groups: in columns
+Grupos: en filas	Groups: in rows
+Grupos: mosaico	Groups: tile
+Guarda en otro archivo los bytes del documento tal cual (los de la vista hexadecimal): sin convertir la codificación, sin BOM ni fines de línea nuevos	Saves the document's bytes as they are (those of the hex view) to another file: no encoding conversion, no BOM or new line endings
+Guarda y recupera con un nombre la disposición de grupos, divisiones y paneles	Saves and restores by name the layout of groups, splits and panes
+Guardando… {} %	Saving… {} %
+Guardar	Save
+Guardar como	Save as
+Guardar como binario…	Save as binary…
+Guardar como…	Save as…
+Guardar con codificación…	Save with encoding…
+Guardar espacio de trabajo…	Save workspace…
+Guardar la macro grabada como…	Save the recorded macro as…
+Guardar todo	Save all
+Guardar y cerrar	Save and close
+Guías de columna	Column guides
+Guías de sangría	Indent guides
+HTML a Markdown	HTML to Markdown
+HTML a texto sin formato	HTML to plain text
+Hasta cuatro grupos de pestañas, en columnas, filas, mosaico o cascada	Up to four tab groups, in columns, rows, tile or cascade
+Herramientas	Tools
+Herramientas externas	External tools
+Herramientas externas…	External tools…
+Hexadecimal	Hexadecimal
+Historial de commits	Commit history
+Historial de deshacer	Undo history
+Historial de deshacer…	Undo history…
+Historial del portapapeles	Clipboard history
+Historial del portapapeles…	Clipboard history…
+Historial y repetición	History and repeat
+IA	AI
+Icono en la bandeja del sistema	System tray icon
+Idioma de la interfaz	Interface language
+Idioma: English	Language: English
+Idioma: español	Language: español
+Ignorar la codificación	Ignore encoding
+Ignorar las líneas en blanco	Ignore blank lines
+Ignorar los comentarios	Ignore comments
+Ignorar los fines de línea	Ignore line endings
+Ignorar mayúsculas y minúsculas	Ignore case
+Igualar el número de columnas	Equalize the number of columns
+Imagen	Image
+Importar ajustes…	Import settings…
+Imprime todo el documento en la impresora predeterminada, sin preguntar	Prints the whole document on the default printer, without asking
+Imprimir	Print
+Imprimir y exportar	Print and export
+Imprimir ya	Print now
+Imprimir…	Print…
+Indexa y busca leyendo el disco directamente: la memoria no crece aunque el archivo sea enorme.	Indexes and searches by reading the disk directly: memory does not grow even if the file is huge.
+Indexando… {} %	Indexing… {} %
+Información del símbolo	Symbol information
+Iniciar o detener la grabación	Start or stop recording
+Inicio	Home
+Inicio lógico de la línea	Logical start of line
+Inmovilizar hasta la celda actual	Freeze up to current cell
+Inmovilizar paneles	Freeze panes
+Inserta en el cursor el contenido de un archivo codificado en Base64	Inserts at the cursor the contents of a Base64-encoded file
+Insertar	Insert
+Insertar / sobrescribir (tecla Insert)	Insert / overwrite (Insert key)
+Insertar carácter por código	Insert character by code
+Insertar columna a la derecha	Insert column to the right
+Insertar columna a la izquierda	Insert column to the left
+Insertar espacios en lugar de tabuladores	Insert spaces instead of tabs
+Insertar fragmento…	Insert snippet…
+Insertar línea vacía arriba	Insert empty line above
+Insertar línea vacía debajo	Insert empty line below
+Insertar saltos de línea en los puntos de ajuste	Insert line breaks at wrap points
+Insertar secuencia numérica	Insert number sequence
+Insertar tabla	Insert table
+Insertar texto repetido	Insert repeated text
+Insertar índice de títulos	Insert table of contents
+Integración con el sistema	System integration
+Intercambiar los extremos de la selección	Swap the ends of the selection
+Invertir caracteres de cada línea	Reverse characters in each line
+Invertir la selección	Invert selection
+Invertir marcadores	Invert bookmarks
+Invertir orden de las líneas	Reverse line order
+Ir a	Go to
+Ir a la definición	Go to definition
+Ir a la última posición editada	Go to last edit position
+Ir a un símbolo del documento…	Go to a symbol in the document…
+Ir a un símbolo del área de trabajo…	Go to a symbol in the workspace…
+Ir al bloque anterior	Go to previous block
+Ir al bloque siguiente	Go to next block
+Ir al desplazamiento	Go to offset
+Ir al desplazamiento…	Go to offset…
+Ir al otro documento	Go to the other document
+Ir al paréntesis pareja	Go to matching bracket
+Ir a…	Go to…
+La primera fila es la cabecera	The first row is the header
+La selección o, sin selección, todo el documento	The selection or, with no selection, the whole document
+La última grabada o seleccionada; si no hay ninguna, pide un archivo	The last recorded or selected one; if there is none, asks for a file
+Las líneas ajustadas continúan con la sangría de la línea.	Wrapped lines continue with the line's indentation.
+Las líneas largas se ajustan en los dos lados; las filas siguen alineadas	Long lines wrap on both sides; rows stay aligned
+Las pestañas fijadas se quedan abiertas	Pinned tabs stay open
+Las teclas del cursor amplían la selección hasta pulsar Esc	Cursor keys extend the selection until Esc is pressed
+Lectura de archivos grandes	Large file reading
+Lectura de archivos grandes: automático	Large file reading: automatic
+Lectura de archivos grandes: sin caché	Large file reading: no cache
+Lectura de archivos grandes: usar caché	Large file reading: use cache
+Lee siempre a través de la caché de Windows: las búsquedas repetidas van desde la RAM, pero un archivo mayor que la RAM la llena.	Always reads through the Windows cache: repeated searches come from RAM, but a file larger than RAM fills it.
+Lista con viñetas	Bulleted list
+Lista de marcadores	Bookmark list
+Lista de marcadores de palabras	Word bookmark list
+Lista de problemas CSV	CSV problem list
+Lista numerada	Numbered list
+Ln {}, Col {}	Ln {}, Col {}
+Los ajustes no se pueden guardar ahora	Settings cannot be saved right now
+Los caracteres que la página de códigos del sistema no tiene se copian como «?»	Characters the system code page does not have are copied as «?»
+Los dos lados han cambiado: elige qué versión se queda	Both sides have changed: choose which version to keep
+Los grupos de pestañas en una cuadrícula	Tab groups in a grid
+Los grupos de pestañas lado a lado	Tab groups side by side
+Los grupos de pestañas uno encima de otro	Tab groups one above another
+Lote de búsquedas y reemplazos	Batch of finds and replacements
+Lote de búsquedas y reemplazos…	Batch of finds and replacements…
+Línea cambiada anterior	Previous changed line
+Línea cambiada siguiente	Next changed line
+Línea lógica anterior	Previous logical line
+Línea lógica siguiente	Next logical line
+Líneas	Lines
+Líneas y ajuste	Lines and wrapping
+MAYÚSCULAS	UPPERCASE
+Macros	Macros
+Mapa de teclado	Keyboard map
+Marcador anterior	Previous bookmark
+Marcador anterior (todas las pestañas)	Previous bookmark (all tabs)
+Marcador siguiente	Next bookmark
+Marcador siguiente (todas las pestañas)	Next bookmark (all tabs)
+Marcadores	Bookmarks
+Marcadores de palabras	Word bookmarks
+Marcar las líneas cambiadas	Mark changed lines
+Marcar las líneas duplicadas (opciones de Duplicados avanzado)	Mark duplicate lines (Advanced duplicates options)
+Marcar o desmarcar la palabra del cursor	Mark or unmark the word at the cursor
+Marcar todas las líneas que coinciden	Mark all matching lines
+Marcas	Marks
+Marcas de cambios de Git en el margen	Git change marks in the margin
+Marcas en la barra de desplazamiento	Marks on the scroll bar
+Marcas: caracteres de control	Marks: control characters
+Marcas: espacios	Marks: spaces
+Marcas: espacios anchos y de no separación	Marks: wide and non-breaking spaces
+Marcas: fin de línea (CR+LF ↵, LF ↓, CR ←)	Marks: line endings (CR+LF ↵, LF ↓, CR ←)
+Marcas: fin del archivo	Marks: end of file
+Marcas: tabuladores	Marks: tabs
+Markdown / HTML	Markdown / HTML
+Markdown a HTML	Markdown to HTML
+Markdown a página HTML (pestaña nueva)	Markdown to HTML page (new tab)
+Markdown a texto sin formato	Markdown to plain text
+Markdown y HTML	Markdown and HTML
+Mayúsculas y minúsculas	Uppercase and lowercase
+Menú Nuevo…	New menu…
+Menú contextual	Context menu
+Menú de usuario	User menu
+Minimapa	Minimap
+Minimizar todas las ventanas	Minimize all windows
+Mis macros	My macros
+Modo CSV/TSV (cuadrícula)	CSV/TSV mode (grid)
+Modo de ajuste	Wrap mode
+Modo de búsqueda	Search mode
+Modo de selección	Selection mode
+Modo de selección en columna	Column selection mode
+Modo sobrescribir (Insert)	Overwrite mode (Insert)
+Mostrar	Show
+Mostrar autoría (blame)	Show authorship (blame)
+Mostrar comillas (texto sin procesar)	Show quotes (raw text)
+Mostrar el archivo actual en el explorador	Show the current file in the explorer
+Mostrar el panel de resultados	Show the results panel
+Mostrar espacios en blanco	Show whitespace
+Mostrar la barra de herramientas	Show the toolbar
+Mostrar la ventana de inicio al arrancar	Show the start window on launch
+Mostrar parámetros	Show parameters
+Mostrar todas las columnas	Show all columns
+Mostrar u ocultar resultados de archivos	Show or hide file results
+Motor con retroceso: (?<=…), (?!…), \1… Más lento; limitado para no bloquearse	Backtracking engine: (?<=…), (?!…), \1… Slower; limited so it does not hang
+Mover columnas a la derecha	Move columns right
+Mover columnas a la izquierda	Move columns left
+Mover el bloque abajo	Move block down
+Mover el bloque arriba	Move block up
+Mover el cursor	Move the cursor
+Mover la pestaña a un grupo nuevo	Move tab to a new group
+Mover la pestaña al grupo siguiente	Move tab to the next group
+Mover línea abajo	Move line down
+Mover línea arriba	Move line up
+Mover o copiar columnas…	Move or copy columns…
+Mover pestaña a la derecha	Move tab right
+Mover pestaña a la izquierda	Move tab left
+Muestra My Edit en el área de notificación; al minimizar, la ventana se oculta ahí	Shows My Edit in the notification area; when minimized, the window hides there
+Muestra lo que otro programa añade al archivo (registros); avisa si se vacía, rota o se borra	Shows what another program appends to the file (logs); warns if it is emptied, rotated or deleted
+Muestra un archivo sin saltos de línea cortado cada N bytes	Shows a file without line breaks cut every N bytes
+My Edit	My Edit
+Más opciones de búsqueda	More search options
+Navegador web integrado	Built-in web browser
+Negrita	Bold
+No	No
+No guardar	Don't save
+No hay carpeta de sincronización	There is no sync folder
+No hay ninguna; pulsa «Nueva».	There are none; press «New».
+No hay tipos de archivo.	There are no file types.
+No se encuentra la carpeta de configuración	Configuration folder not found
+No se pudieron sincronizar los ajustes	Settings could not be synced
+Nombre del archivo	File name
+Nombre:	Name:
+Normalizar Unicode NFC	Normalize Unicode NFC
+Normalizar Unicode NFD	Normalize Unicode NFD
+Normalizar Unicode NFKC	Normalize Unicode NFKC
+Normalizar Unicode NFKD	Normalize Unicode NFKD
+Nueva	New
+Nueva conversación con la IA	New conversation with the AI
+Nuevo	New
+Nuevo con codificación	New with encoding
+Nuevo desde plantilla	New from template
+Nuevo especial	New special
+Nuevo tipo	New type
+Nuevo y pegar	New and paste
+Nuevo y pegar como HTML	New and paste as HTML
+Nuevo y pegar como Markdown	New and paste as Markdown
+Nuevo y pegar como cita	New and paste as quote
+Números de línea	Line numbers
+Números de línea relativos	Relative line numbers
+Ocultar columnas	Hide columns
+Olvidar los marcadores guardados de archivos cerrados	Forget saved bookmarks of closed files
+Opciones de comparación	Compare options
+Opciones de macros	Macro options
+Opciones de macros…	Macro options…
+Orden aleatorio	Random order
+Ordenación avanzada	Advanced sort
+Ordenación avanzada (varias claves)…	Advanced sort (multiple keys)…
+Ordenación avanzada (varias columnas)…	Advanced sort (multiple columns)…
+Ordenar	Sort
+Ordenar alfabéticamente (español: ñ después de n)	Sort alphabetically (Spanish: ñ after n)
+Ordenar alfabéticamente (regional, sin acentos ni mayúsculas)	Sort alphabetically (locale-aware, ignoring accents and case)
+Ordenar alfabéticamente descendente (regional)	Sort alphabetically descending (locale-aware)
+Ordenar cadenas divididas (en la selección)	Sort split strings (in selection)
+Ordenar direcciones IPv4 ascendente	Sort IPv4 addresses ascending
+Ordenar direcciones IPv4 descendente	Sort IPv4 addresses descending
+Ordenar direcciones IPv6 ascendente	Sort IPv6 addresses ascending
+Ordenar direcciones IPv6 descendente	Sort IPv6 addresses descending
+Ordenar en orden natural	Sort in natural order
+Ordenar filas y columnas	Sort rows and columns
+Ordenar las columnas por nombre (A → Z)	Sort columns by name (A → Z)
+Ordenar las columnas por nombre (Z → A)	Sort columns by name (Z → A)
+Ordenar líneas ascendente	Sort lines ascending
+Ordenar líneas descendente	Sort lines descending
+Ordenar numéricamente	Sort numerically
+Ordenar pestañas	Sort tabs
+Ordenar pestañas por fecha de modificación	Sort tabs by modification date
+Ordenar pestañas por nombre	Sort tabs by name
+Ordenar pestañas por ruta	Sort tabs by path
+Ordenar pestañas por tipo	Sort tabs by type
+Ordenar por columna	Sort by column
+Ordenar por columna (numérico)	Sort by column (numeric)
+Ordenar por fecha y hora (antiguas primero)	Sort by date and time (oldest first)
+Ordenar por fecha y hora (recientes primero)	Sort by date and time (newest first)
+Ordenar por frecuencia (menos frecuentes primero)	Sort by frequency (least frequent first)
+Ordenar por frecuencia (más frecuentes primero)	Sort by frequency (most frequent first)
+Ordenar por la columna A → Z	Sort by column A → Z
+Ordenar por la columna Z → A	Sort by column Z → A
+Ordenar por la palabra N (la del cursor)	Sort by word N (the one at the cursor)
+Ordenar por longitud	Sort by length
+Ordenar por número de palabras (menos a más)	Sort by word count (fewest to most)
+Ordenar por número de palabras (más a menos)	Sort by word count (most to fewest)
+Ordenar por similitud con la línea del cursor	Sort by similarity to the cursor line
+Ordenar por tipo de dato	Sort by data type
+Ordenar sin distinguir mayúsculas	Sort case-insensitively
+Ordenar y quitar duplicadas	Sort and remove duplicates
+Organizar favoritos	Organize favorites
+Organizar favoritos…	Organize favorites…
+Paleta de comandos…	Command palette…
+Panel de Git	Git panel
+Panel de IA	AI panel
+Panel de documentos abiertos	Open documents panel
+Panel de salida de macros	Macro output panel
+Paneles	Panels
+Pantalla completa	Full screen
+PascalCase	PascalCase
+Pega el código HTML que otra aplicación copió (por ejemplo, un navegador)	Paste the HTML code that another application copied (for example, a browser)
+Pegado especial	Paste special
+Pegar	Paste
+Pegar columnas (delante de la actual)	Paste columns (before the current one)
+Pegar como una sola línea	Paste as a single line
+Pegar el HTML del portapapeles	Paste HTML from the clipboard
+Pegar en la codificación del sistema	Paste in the system encoding
+Pegar entre comillas (> )	Paste as quote (> )
+Permite que Claude Code u otros agentes usen My Edit (solo en este equipo)	Lets Claude Code or other agents use My Edit (on this computer only)
+Permitir editar el rango	Allow editing the range
+Personalizar barras y menús	Customize toolbars and menus
+Personalizar barras y menús…	Customize toolbars and menus…
+Pestaña anterior	Previous tab
+Pestaña siguiente	Next tab
+Pestañas cerradas recientemente	Recently closed tabs
+Plegado y esquema	Folding and outline
+Plegar el nivel 1	Fold level 1
+Plegar el nivel 2	Fold level 2
+Plegar el nivel 3	Fold level 3
+Plegar el nivel 4	Fold level 4
+Plegar el nivel 5	Fold level 5
+Plegar el nivel 6	Fold level 6
+Plegar el nivel 7	Fold level 7
+Plegar el nivel 8	Fold level 8
+Plegar o desplegar el bloque	Fold or unfold the block
+Plegar todo	Fold all
+Plegar todo o desplegar todo	Fold all or unfold all
+Plug-ins	Plug-ins
+Poner o quitar marcador	Toggle bookmark
+Por líneas completas aunque el ajuste de línea las parta en filas	By whole lines even if word wrap splits them into rows
+Preferencias	Preferences
+Preferencias…	Preferences…
+Preguntar a la IA sobre la selección…	Ask AI about the selection…
+Preparar el archivo actual (stage)	Stage the current file
+Principio de la ventana	Top of the window
+Problema CSV siguiente	Next CSV problem
+Problema anterior	Previous problem
+Problema siguiente	Next problem
+Problemas (diagnósticos)	Problems (diagnostics)
+Propiedades del archivo	File properties
+Propiedades del archivo…	File properties…
+Proyectos	Projects
+Pull (solo avance rápido)	Pull (fast-forward only)
+Push	Push
+Página…	Page…
+Párrafo (sin título)	Paragraph (no title)
+Quedarse con la de este equipo	Keep the one from this computer
+Quitar	Remove
+Quitar cadenas divididas duplicadas (en la selección)	Remove duplicate split strings (in selection)
+Quitar comillas innecesarias	Remove unnecessary quotes
+Quitar duplicadas (conservar la primera)	Remove duplicates (keep first)
+Quitar duplicadas (conservar la última)	Remove duplicates (keep last)
+Quitar duplicadas con las opciones avanzadas	Remove duplicates with advanced options
+Quitar duplicadas consecutivas	Remove consecutive duplicates
+Quitar duplicados	Remove duplicates
+Quitar el filtro	Remove the filter
+Quitar el formato	Remove formatting
+Quitar espacios a ambos lados	Trim spaces on both sides
+Quitar espacios al final	Trim trailing spaces
+Quitar espacios al principio	Trim leading spaces
+Quitar espacios de las celdas	Trim spaces in cells
+Quitar filas duplicadas por columnas…	Remove duplicate rows by columns…
+Quitar la alineación (espacios de todas las celdas)	Remove alignment (spaces in all cells)
+Quitar la división	Remove the split
+Quitar la primera fila	Remove the first row
+Quitar la primera selección	Remove the first selection
+Quitar la última selección	Remove the last selection
+Quitar los enlaces	Remove links
+Quitar los marcadores de todas las pestañas	Remove bookmarks from all tabs
+Quitar los saltos de línea de la selección	Remove line breaks from the selection
+Quitar saltos de línea dentro de las celdas	Remove line breaks inside cells
+Quitar todos los marcadores	Remove all bookmarks
+Quitar todos los marcadores de palabras	Remove all word bookmarks
+Ramas	Branches
+Reabrir como binario	Reopen as binary
+Reabrir como texto	Reopen as text
+Reabrir pestaña cerrada	Reopen closed tab
+Recargar desde el disco	Reload from disk
+Recordar posición y tamaño	Remember position and size
+Reducir sangría	Decrease indent
+Reemplazar	Replace
+Reemplazar en archivos…	Replace in files…
+Reemplazar todo	Replace all
+Reemplazar:	Replace:
+Reemplazar…	Replace…
+Reescribir selección con instrucciones…	Rewrite selection with instructions…
+Regex avanzada (lookaround y retroreferencias)	Advanced regex (lookaround and backreferences)
+Regla	Ruler
+Rehacer	Redo
+Reiniciar servidores de lenguaje	Restart language servers
+Rellenar columna…	Fill column…
+Renombrar archivo	Rename file
+Renombrar…	Rename…
+Repetido, añade la línea siguiente	Repeated, adds the next line
+Repetir acción N veces	Repeat action N times
+Repetir acción N veces…	Repeat action N times…
+Repetir el último comando	Repeat last command
+Repetir la última ordenación avanzada	Repeat last advanced sort
+Resaltado	Highlighting
+Resaltado de sintaxis	Syntax highlighting
+Resaltado:	Highlighting:
+Resaltado: Batch (cmd, bat)	Highlighting: Batch (cmd, bat)
+Resaltado: C	Highlighting: C
+Resaltado: C#	Highlighting: C#
+Resaltado: C++	Highlighting: C++
+Resaltado: CSS	Highlighting: CSS
+Resaltado: CSV	Highlighting: CSV
+Resaltado: Go	Highlighting: Go
+Resaltado: HTML	Highlighting: HTML
+Resaltado: INI / configuración	Highlighting: INI / configuration
+Resaltado: JSON	Highlighting: JSON
+Resaltado: Java	Highlighting: Java
+Resaltado: JavaScript	Highlighting: JavaScript
+Resaltado: Markdown	Highlighting: Markdown
+Resaltado: PHP	Highlighting: PHP
+Resaltado: PowerShell	Highlighting: PowerShell
+Resaltado: Python	Highlighting: Python
+Resaltado: Registro (log)	Highlighting: Log
+Resaltado: Rust	Highlighting: Rust
+Resaltado: SQL	Highlighting: SQL
+Resaltado: Shell (sh, bash)	Highlighting: Shell (sh, bash)
+Resaltado: TOML	Highlighting: TOML
+Resaltado: TSV	Highlighting: TSV
+Resaltado: Texto sin formato	Highlighting: Plain text
+Resaltado: TypeScript	Highlighting: TypeScript
+Resaltado: XML	Highlighting: XML
+Resaltado: YAML	Highlighting: YAML
+Resaltado: automático (por extensión)	Highlighting: automatic (by extension)
+Resaltar la línea actual	Highlight current line
+Resaltar la palabra bajo el cursor	Highlight the word under the cursor
+Resaltar las coincidencias mientras escribes	Highlight matches as you type
+Resaltar paréntesis parejos	Highlight matching brackets
+Restablecer el ancho de las columnas	Reset column widths
+Restablecer el menú	Reset the menu
+Restablecer la barra	Reset the toolbar
+Restablecer todos los ajustes	Reset all settings
+Restablecer todos los ajustes…	Reset all settings…
+Restablecer zoom	Reset zoom
+Resultado anterior	Previous result
+Resultado siguiente	Next result
+Resultados de búsqueda	Search results
+Ruta completa del archivo	Full file path
+Ruta y carpeta	Path and folder
+SOB	OVR
+Salir	Exit
+Salto a etiqueta (archivo:línea bajo el cursor)	Jump to tag (file:line under the cursor)
+Sangría del ajuste	Wrap indent
+Se aplica al lenguaje del documento activo (Ver › Resaltado).	Applies to the language of the active document (View › Highlighting).
+Las líneas se comparan siempre por su texto; sin esta opción, si el texto es igual pero la codificación o el BOM no, el resultado lo dice (los bytes: Comparar en hexadecimal)	Lines are always compared by their text; without this option, when the text is the same but the encoding or the BOM is not, the result says so (the bytes: Compare as hexadecimal)
+Se dibujan con «Mostrar espacios en blanco» activado.	They are drawn when «Show whitespace» is enabled.
+Secuencia numérica…	Number sequence…
+Secuencias de escape en texto normal (\n, \t, \xNN, \uNNNN)	Escape sequences in plain text (\n, \t, \xNN, \uNNNN)
+Seguir el final del archivo	Follow the end of the file
+Sel: {}	Sel: {}
+Seleccionar	Select
+Seleccionar hasta el paréntesis pareja	Select to the matching bracket
+Seleccionar la columna	Select the column
+Seleccionar las líneas marcadas	Select the bookmarked lines
+Seleccionar línea	Select line
+Seleccionar palabra	Select word
+Seleccionar todas las coincidencias	Select all matches
+Seleccionar todo	Select all
+Selección en columna hacia abajo	Column selection down
+Selección en columna hacia arriba	Column selection up
+Selección en columna hacia la derecha	Column selection right
+Selección en columna hacia la izquierda	Column selection left
+Selección muy grande	Very large selection
+Selección múltiple	Multiple selection
+Servidor MCP para agentes externos	MCP server for external agents
+Servidor MCP para agentes externos…	MCP server for external agents…
+Servidores de lenguaje	Language servers
+Servidores de lenguaje…	Language servers…
+Siempre encima	Always on top
+Siguiente	Next
+Siguiente carácter de aviso	Next warning character
+Siguiente error ortográfico	Next spelling error
+Siguiente resultado de archivos	Next file result
+Sin ajuste de línea	No word wrap
+Sin caché solo si el archivo no cabe holgadamente en la RAM (40 % de la memoria total o 60 % de la disponible).	Uncached only if the file does not fit comfortably in RAM (40% of total memory or 60% of available).
+Sin selección, copia la línea del cursor	With no selection, copies the cursor line
+Sin selección, corta la línea del cursor	With no selection, cuts the cursor line
+Sincronizar ahora	Sync now
+Sincronizar ajustes	Sync settings
+Sincronizar ajustes ahora	Sync settings now
+Sincronizar ajustes…	Sync settings…
+Sincronizar el desplazamiento de la vista previa	Sync preview scrolling
+Sincronizar los cursores	Sync cursors
+Solo lectura	Read-only
+Solo palabras completas	Whole words only
+Subir	Up
+Sugerencias de completado	Completion suggestions
+Sugerencias para la palabra del cursor	Suggestions for the word at the cursor
+Sumas de comprobación (MD5, SHA, CRC32)…	Checksums (MD5, SHA, CRC32)…
+Sustituye el bloque de enfrente por este (se deshace con Ctrl+Z en el otro documento)	Replaces the opposite block with this one (undo with Ctrl+Z in the other document)
+Sí	Yes
+Símbolos y diacríticos	Symbols and diacritics
+Símbolos y diacríticos…	Symbols and diacritics…
+Tab inserta espacios:	Tab inserts spaces:
+Tabla dinámica…	Pivot table…
+Tabulación y sangría	Tabs and indentation
+Tabulación, ajuste, resaltado, codificación y fin de línea por extensión	Tabs, wrapping, highlighting, encoding and line ending by extension
+Tabuladores a espacios	Tabs to spaces
+Tachado	Strikethrough
+Tema	Theme
+Tema: claro	Theme: light
+Tema: oscuro	Theme: dark
+Tema: según el sistema	Theme: follow system
+Terminar la comparación	End comparison
+Texto o expresión regular	Text or regular expression
+Texto repetido…	Repeat text…
+Tilde (~) en la siguiente letra	Tilde (~) on the next letter
+Tipo Título	Title Case
+Tipos de archivo	File types
+Tipos de archivo guardados	Saved file types
+Tipos de archivo…	File types…
+Trabajando…	Working…
+Traducir selección…	Translate selection…
+Transponer (filas ↔ columnas)	Transpose (rows ↔ columns)
+Título 1	Heading 1
+Título 2	Heading 2
+Título 3	Heading 3
+Título 4	Heading 4
+Título 5	Heading 5
+Título 6	Heading 6
+Títulos (Markdown / HTML)	Headings (Markdown / HTML)
+Ubicaciones (referencias y símbolos)	Locations (references and symbols)
+Ubicación anterior (referencias)	Previous location (references)
+Ubicación siguiente (referencias)	Next location (references)
+Un archivo con bytes NUL se abre como binario (bytes tal cual) en lugar de como texto	A file with NUL bytes opens as binary (raw bytes) instead of as text
+Un solo paso de deshacer	A single undo step
+Une las líneas seleccionadas (deshace «Insertar saltos de línea en los puntos de ajuste»)	Joins the selected lines (undoes «Insert line breaks at wrap points»)
+Unicode y ancho de caracteres	Unicode and character width
+Unir los grupos de pestañas	Merge tab groups
+Unir líneas	Join lines
+Usar la de la carpeta	Use the one from the folder
+Usar servidores de lenguaje	Use language servers
+Usuario	User
+Utilidades	Utilities
+Validación	Validation
+Valores por extensión: tabulación, ajuste y resaltado mientras la pestaña tiene ese archivo; codificación al abrir archivos sin BOM; fin de línea y codificación de los archivos vacíos.	Per-extension values: tabs, wrapping and highlighting while the tab has that file; encoding when opening files without BOM; line ending and encoding of empty files.
+Ventana	Window
+Ventana de inicio	Startup window
+Ventana e inicio	Window and startup
+Ver	View
+Ver cambios del archivo	View file changes
+Verificar con el archivo en disco (SHA-256)	Verify against the file on disk (SHA-256)
+Verificar el archivo guardado	Verify the saved file
+Verificar tras guardar	Verify after saving
+Vista hexadecimal	Hex view
+Vista previa (Markdown / HTML)	Preview (Markdown / HTML)
+Vista previa y web	Preview and web
+Volver a abrir	Reopen
+Volver a abrir con codificación	Reopen with encoding
+Volver a comparar	Compare again
+Vuelve a donde estaba el cursor antes del último salto	Returns to where the cursor was before the last jump
+Vuelve a leer el archivo tras guardar y compara su contenido con el documento	Re-reads the file after saving and compares its contents with the document
+Zoom	Zoom
+Zoom (Ctrl+rueda)	Zoom (Ctrl+wheel)
+a {} b {}	a {} b {}
+camelCase	camelCase
+copia local	local copy
+enviado:	sent:
+iNVERTIR mayúsculas	iNVERT CASE
+kebab-case	kebab-case
+minúsculas	lowercase
+no disponible	not available
+nombre o id	name or id
+recibido:	received:
+snake_case	snake_case
+{} líneas	{} lines
+{} selecciones	{} selections
+~{} líneas	~{} lines
+«{}» tiene cambios sin guardar recuperados de la sesión anterior que aún no se han aplicado (el archivo se está cargando). Si cierras ahora se perderán; cancela y espera a que termine de cargar para revisarlos y guardarlos.	«{}» has unsaved changes recovered from the previous session that have not been applied yet (the file is still loading). If you close now they will be lost; cancel and wait for loading to finish so you can review and save them.
+¿Quieres guardar los cambios de «{}»?	Do you want to save the changes to «{}»?
+— separador —	— separator —
+…	…
+Sintaxis {}	Syntax {}
+Documento demasiado grande para comprobar la sintaxis	Document too large to check syntax
+No se han encontrado problemas de sintaxis.	No syntax problems found.
+Instalar las macros de ejemplo	Install the sample macros
+Sumar números, envolver en etiquetas, información de una IP y validar XML, en la carpeta de macros	Sum numbers, wrap in tags, IP address info and XML validation, in the macros folder
+Fuente y representación	Font and rendering
+Fuente para otros alfabetos…	Font for other scripts…
+Fuente para otros alfabetos	Font for other scripts
+Fuente para los caracteres que no tiene la del texto (chino, japonés, coreano, árabe, hebreo…)	Font for the characters the text font lacks (Chinese, Japanese, Korean, Arabic, Hebrew…)
+Quitar la fuente para otros alfabetos	Remove the font for other scripts
+Texto ajustado a los píxeles	Text fitted to pixels
+Ajusta el contorno de las letras a la rejilla de píxeles: texto más nítido	Fits glyph outlines to the pixel grid: sharper text
+Posición de las letras por subpíxeles	Subpixel glyph positioning
+Coloca las letras en fracciones de píxel: espaciado más regular, algo más suave	Places glyphs at fractions of a pixel: more even spacing, slightly softer
+Suavizado de bordes	Edge smoothing
+Bordes suavizados en líneas y formas (sin él, bordes de píxel duro)	Smoothed edges on lines and shapes (without it, hard pixel edges)
+Coincidencias solapadas	Overlapping matches
+Buscar siguiente empieza un carácter después del inicio de la coincidencia seleccionada: «aa» en «aaa» se encuentra dos veces	Find next starts one character after the start of the selected match: «aa» in «aaa» is found twice
+Añadir una condición sobre este campo	Add a condition on this field
+Ya está en el filtro	Already in the filter
+Clic: añadir al filtro	Click: add to the filter
+no es una fuente TrueType u OpenType	is not a TrueType or OpenType font
+la fuente está dañada o incompleta ({})	the font is damaged or incomplete ({})
+{} Se usa la fuente predeterminada.	{} The default font is used.
+{} de {} no es un JSON válido; no se ha copiado	{} in {} is not valid JSON; it was not copied
+este equipo	this computer
+la carpeta	the folder
+la fuente está incompleta	the font is incomplete
+la fuente tiene un tamaño de cuadrícula no válido ({})	the font has an invalid grid size ({})
+# Folder trust (trust_ui.rs).
+¿Confías en «{}»?	Do you trust “{}”?
+Puede traer programas que se ejecuten.	It may bring programs that get run.
+Git y los servidores de lenguaje pueden ejecutar programas que vengan en ella.	Git and the language servers can run programs that come with it.
+Confiar	Trust
+No confiar	Don't trust
+Puedes editar los archivos igual, sin Git ni servidores de lenguaje	You can still edit the files, without Git or language servers
+Confianza de la carpeta…	Folder trust…
+Permite o impide que Git y los servidores de lenguaje se ejecuten en la carpeta del archivo actual	Allows or stops Git and the language servers in the current file's folder
+El documento no tiene archivo	The document has no file
+Ya confías en esta carpeta; puedes quitarla en Preferencias › General y sesión	You already trust this folder; you can remove it in Preferences › General and session
+Carpetas de confianza	Trusted folders
+Todavía no has respondido por ninguna carpeta.	You have not answered for any folder yet.
+Olvida la respuesta: se volverá a preguntar	Forgets the answer: it will be asked again
+Confías	Trusted
+No confías	Not trusted
+Git está desactivado aquí: no has confiado en esta carpeta	Git is off here: you have not trusted this folder
+Para generar las etiquetas tienes que confiar en la carpeta	To generate the tags you have to trust the folder

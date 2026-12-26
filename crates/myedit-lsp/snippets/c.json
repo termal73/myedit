@@ -1,0 +1,22 @@
+{
+  "Programa principal": {
+    "prefix": "main",
+    "body": ["int main(int argc, char *argv[]) {", "\t$0", "\treturn 0;", "}"],
+    "description": "Función main"
+  },
+  "Guarda de inclusión": {
+    "prefix": "guarda",
+    "body": ["#ifndef ${1:${TM_FILENAME_BASE/(.*)/${1:/upcase}/}_H}", "#define ${1}", "", "$0", "", "#endif /* ${1} */"],
+    "description": "#ifndef / #define / #endif"
+  },
+  "Bucle for": {
+    "prefix": "for",
+    "body": ["for (${1:int} ${2:i} = 0; ${2:i} < ${3:n}; ${2:i}++) {", "\t$0", "}"],
+    "description": "Bucle for con índice reflejado"
+  },
+  "Switch": {
+    "prefix": "switch",
+    "body": ["switch (${1:valor}) {", "case ${2:0}:", "\t$0", "\tbreak;", "default:", "\tbreak;", "}"],
+    "description": "switch con default"
+  }
+}

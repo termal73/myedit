@@ -1,0 +1,16 @@
+[package]
+name = "egui-software-render"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later AND (MIT OR Apache-2.0)"
+description = "Draws egui meshes with the processor, only where the picture changed"
+publish = false
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+constify = "0.0.1"
+egui = { version = "0.37", default-features = false }
+strength_reduce = "0.2.4"

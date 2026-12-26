@@ -1,0 +1,6 @@
+/target
+target/
+*.pem
+.omc/
+dist/
+__pycache__/

@@ -1,0 +1,17 @@
+#title = "Envolver palabra en etiquetas"
+// Rodea con <b>...</b> la palabra de la columna 6 de la línea 2, dice
+// dónde quedó el cursor, sube una línea, selecciona los dos últimos
+// caracteres y escribe una línea nueva en el punto activo.
+document.selection.SetActivePoint(eePosLogical, 6, 2);
+document.selection.SelectWord();
+var w = document.selection.Text;
+document.selection.Text = "<b>" + w + "</b>";
+OutputBar.writeln("x=" + document.selection.GetActivePointX(eePosLogical) +
+                  " y=" + document.selection.GetActivePointY(eePosLogical));
+document.selection.LineUp(false, 1);
+document.selection.EndOfLine(false, eeLineLogical);
+document.selection.CharLeft(true, 2);
+OutputBar.writeln("sel=" + document.selection.Text + " vacía=" + document.selection.IsEmpty);
+document.selection.Collapse();
+document.selection.NewLine();
+document.selection.Text = "nueva";

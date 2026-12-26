@@ -1,0 +1,15 @@
+[package]
+name = "myedit-update"
+version = "0.8.4"
+edition.workspace = true
+license.workspace = true
+description = "Optional, signed self-update for My Edit (Windows exe)"
+
+[dependencies]
+ureq = { version = "2", default-features = false, features = ["tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ed25519-dalek = { version = "3", default-features = false }
+sha2 = "0.10"
+hex = "0.4"
+semver = "1"

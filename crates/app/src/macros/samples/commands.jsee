@@ -1,0 +1,18 @@
+#title = "Comandos por identificador"
+// Mayúsculas en la primera línea con el id de EmEditor, estado de un
+// comando y un id sin equivalente.
+document.selection.StartOfDocument(false);
+document.selection.SelectLine();
+editor.ExecuteCommandByID(4149);  // EEID_MAKE_UPPER
+var st = editor.QueryStatusByID(4124);  // EEID_EDIT_UNDO
+OutputBar.writeln("deshacer: " + ((st & eeStatusEnabled) ? "sí" : "no"));
+try {
+    editor.ExecuteCommandByID(9999);
+} catch (e) {
+    OutputBar.writeln("error: " + e.message);
+}
+editor.ExecuteCommandByID("edit.duplicate_line");
+var docs = new Enumerator(editor.Documents);
+for (; !docs.atEnd(); docs.moveNext()) {
+    OutputBar.writeln("doc " + docs.item().Index + " " + (docs.item() === document));
+}

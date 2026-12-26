@@ -1,0 +1,10 @@
+#title = "Numerar líneas"
+// Numera cada línea y quita los espacios del final, línea a línea.
+var total = document.GetLines();
+for (var y = 1; y <= total; y++) {
+    var s = document.GetLine(y);
+    document.selection.SetActivePoint(eePosLogical, 1, y);
+    document.selection.SetActivePoint(eePosLogical, s.length + 1, y, true);
+    document.selection.Text = y + ": " + s.replace(/\s+$/, "");
+}
+OutputBar.writeln("líneas: " + total + ", con newline: " + JSON.stringify(document.GetLine(1, eeGetLineWithNewLines)));

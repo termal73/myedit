@@ -1,0 +1,19 @@
+[package]
+name = "myedit-testplugin"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Test plug-in with the EmEditor plug-in ABI (7 exports), driven by a JSON script; used by the headless host tests and the app e2e"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[target.'cfg(windows)'.dependencies]
+serde_json = "1"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }

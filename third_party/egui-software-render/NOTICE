@@ -1,0 +1,13 @@
+egui software rasteriser (vendored, modified)
+=============================================
+
+Source:   https://github.com/DGriffin91/egui_software_backend, version 0.0.3
+Files:    src/color, src/math, src/raster, src/render.rs, src/egui_texture.rs
+License:  MIT OR Apache-2.0 (LICENSE-MIT and LICENSE-APACHE in this folder)
+
+Changes: egui 0.37; meshes arrive as slices with a clip in whole pixels;
+textured rectangles sample the same texels however they are clipped; the
+statistics, caches and window of the original are not included.
+
+src/lib.rs (which parts of the window changed, and drawing only those) is
+part of My Edit and has its licence, AGPL-3.0-or-later.

@@ -1,0 +1,118 @@
+#title = "Validar XML (bien formado)"
+// Comprueba que el documento es XML bien formado, sin componentes externos:
+// etiquetas cerradas en orden, un único elemento raíz, atributos entre
+// comillas y sin repetir, comentarios, CDATA e instrucciones de
+// procesamiento terminados y entidades conocidas. Lleva el cursor al
+// primer error y lo escribe en la ventana de resultados.
+var n = document.GetLines();
+var parts = [];
+for (var y = 1; y <= n; y++) parts.push(document.GetLine(y));
+var src = parts.join("\n");
+function lineCol(i) {
+    var line = 1, col = 1;
+    for (var k = 0; k < i; k++) {
+        if (src.charCodeAt(k) === 10) { line++; col = 1; } else col++;
+    }
+    return [line, col];
+}
+function fail(i, msg) { throw { at: i, msg: msg }; }
+var NAME = /^[A-Za-z_:][\w:.\-]*/;
+var ENT = /^&(?:lt|gt|amp|quot|apos|#\d+|#x[0-9A-Fa-f]+);/;
+function checkText(s, base) {
+    var k = s.indexOf("&");
+    while (k >= 0) {
+        if (!ENT.test(s.substr(k, 12))) fail(base + k, "Entidad desconocida o «&» sin escapar");
+        k = s.indexOf("&", k + 1);
+    }
+}
+function validate() {
+    var stack = [], roots = 0, i = 0;
+    while (i < src.length) {
+        var lt = src.indexOf("<", i);
+        var text = lt < 0 ? src.substring(i) : src.substring(i, lt);
+        if (stack.length === 0 && /\S/.test(text)) fail(i + text.search(/\S/), "Texto fuera del elemento raíz");
+        checkText(text, i);
+        if (lt < 0) break;
+        i = lt;
+        if (src.substr(i, 4) === "<!--") {
+            var e = src.indexOf("-->", i + 4);
+            if (e < 0) fail(i, "Comentario sin cerrar");
+            i = e + 3; continue;
+        }
+        if (src.substr(i, 9) === "<![CDATA[") {
+            if (!stack.length) fail(i, "CDATA fuera del elemento raíz");
+            var c = src.indexOf("]]>", i);
+            if (c < 0) fail(i, "Sección CDATA sin cerrar");
+            i = c + 3; continue;
+        }
+        if (src.substr(i, 2) === "<?") {
+            var q = src.indexOf("?>", i);
+            if (q < 0) fail(i, "Instrucción de procesamiento sin cerrar");
+            i = q + 2; continue;
+        }
+        if (src.substr(i, 2) === "<!") {
+            var d = src.indexOf(">", i);
+            if (d < 0) fail(i, "Declaración sin cerrar");
+            i = d + 1; continue;
+        }
+        var closing = src.charAt(i + 1) === "/";
+        var j = i + (closing ? 2 : 1);
+        var nm = NAME.exec(src.substring(j, j + 256));
+        if (!nm) fail(i, "Nombre de etiqueta no válido");
+        var name = nm[0];
+        j += name.length;
+        if (closing) {
+            var gt = src.indexOf(">", j);
+            if (gt < 0 || /\S/.test(src.substring(j, gt))) fail(i, "Etiqueta de cierre </" + name + "> mal formada");
+            if (!stack.length) fail(i, "</" + name + "> sin etiqueta de apertura");
+            var top = stack.pop();
+            if (top.name !== name) fail(i, "</" + name + "> cierra <" + top.name + "> (abierta en la línea " + lineCol(top.at)[0] + ")");
+            i = gt + 1; continue;
+        }
+        var seen = {};
+        for (;;) {
+            var ws = /^\s*/.exec(src.substring(j, j + 4096))[0].length;
+            j += ws;
+            var ch = src.charAt(j);
+            if (ch === "") fail(i, "Etiqueta <" + name + "> sin cerrar");
+            if (ch === ">" || src.substr(j, 2) === "/>") break;
+            if (!ws) fail(j, "Falta un espacio entre atributos");
+            var an = NAME.exec(src.substring(j, j + 256));
+            if (!an) fail(j, "Atributo no válido en <" + name + ">");
+            if (seen[an[0]]) fail(j, "Atributo «" + an[0] + "» repetido");
+            seen[an[0]] = true;
+            j += an[0].length;
+            var eq = /^\s*=\s*/.exec(src.substring(j, j + 256));
+            if (!eq) fail(j, "Falta «=» tras el atributo «" + an[0] + "»");
+            j += eq[0].length;
+            var qc = src.charAt(j);
+            if (qc !== "\"" && qc !== "'") fail(j, "Valor del atributo «" + an[0] + "» sin comillas");
+            var end = src.indexOf(qc, j + 1);
+            if (end < 0) fail(j, "Valor del atributo «" + an[0] + "» sin comilla de cierre");
+            var val = src.substring(j + 1, end);
+            if (val.indexOf("<") >= 0) fail(j, "«<» dentro del valor de un atributo");
+            checkText(val, j + 1);
+            j = end + 1;
+        }
+        var empty = src.charAt(j) === "/";
+        if (!stack.length) {
+            roots++;
+            if (roots > 1) fail(i, "Más de un elemento raíz");
+        }
+        if (!empty) stack.push({ name: name, at: i });
+        i = j + (empty ? 2 : 1);
+    }
+    if (stack.length) fail(stack[stack.length - 1].at, "<" + stack[stack.length - 1].name + "> sin cerrar");
+    if (!roots) fail(0, "No hay elemento raíz");
+}
+try {
+    validate();
+    OutputBar.writeln("XML bien formado.");
+    status = "XML bien formado";
+} catch (e) {
+    if (e.at === undefined) throw e;
+    var lc = lineCol(e.at);
+    OutputBar.writeln("Línea " + lc[0] + ", columna " + lc[1] + ": " + e.msg);
+    status = "XML no válido: " + e.msg;
+    document.selection.SetActivePoint(eePosLogical, lc[1], lc[0]);
+}
