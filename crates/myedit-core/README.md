@@ -1,5 +1,7 @@
 # myedit-core
 
+**Español** · [English](README.en.md)
+
 Motor de texto de **My Edit**, un editor para Windows pensado para abrir y editar
 ficheros enormes (varios GB, más de 100 M de líneas) de forma instantánea.
 Este crate no tiene interfaz: la UI (`app`, egui) se escribe aparte contra la API

@@ -13,6 +13,8 @@
   <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/rust-stable-orange?logo=rust" alt="Rust"></a>
 </p>
 
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="docs/screenshots/datos-json.png" alt="My Edit filtrando un JSON Lines con el panel Datos" width="900">
 </p>
